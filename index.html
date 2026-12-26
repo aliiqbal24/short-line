@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123435">
+<title>Short Line · A model railway for the kitchen table</title>
+<meta name="description" content="Send a letter by train. Remove a screen and the track gets shorter. A tiny local railway running on Admiral OS.">
+<meta property="og:image" content="https://aliiqbal24.github.io/short-line/railway.jpg">
+<link rel="icon" href="stamp.svg">
+<link rel="stylesheet" href="screen.css">
+<script defer src="art.js"></script><script defer src="show.js"></script>
+</head>
+<body>
+<header><div><img src="stamp.svg" width="36" height="36" alt=""> SHORT LINE <span>/</span> <small>Railway post</small></div>
+<a href="https://github.com/aliiqbal24/short-line">Source ↗</a></header>
+<main>
+<section class="bill">
+<div><h1>Dinner by rail.</h1><p>Line up three screens. Send a tiny mail train. <br>Take a screen away and the trip gets shorter.</p></div>
+<a class="play" href="demo.mp4" data-show="film"><svg width="20" height="18" viewBox="0 0 20 18" aria-hidden="true"><path d="M4 1L18 9L4 17Z" fill="currentColor"/></svg>Watch the film <b>1:34</b></a></section>
+<section aria-label="Try the railway" class="table">
+<div class="rail"><strong>Browser model</strong><span id="length">2 legs · 7.8 s</span><button type="button" id="reset">Reset ↺</button></div>
+<div id="route" aria-hidden="true">
+<div><canvas></canvas><strong>Juniper</strong></div>
+<div id="middle"><canvas></canvas><strong>Copper Hill</strong></div>
+<div><canvas></canvas><strong>Snowcap</strong></div>
+</div>
+<div id="bar"></div>
+<form>
+<div class="card">
+<div class="pair"><label for="letter" id="from">Juniper → Snowcap</label> <span id="note">1 / 2</span></div>
+<input id="letter" required maxlength="64" value="Noodles are ready!" autocomplete="off" aria-label="Your letter">
+</div>
+<button id="go">Send by rail →</button>
+</form>
+<div class="under"><p id="explain" role="status">This model runs in your browser. Your message stays on this page.</p><button type="button" id="toggle" hidden>Remove Copper Hill</button></div>
+</section>
+<section class="evidence">
+<h2>On the real railway</h2>
+<p>One service runs on Admiral OS in a local x86 virtual machine. Three independent browsers join the same line. Closing Copper Hill starts a 12-second wait before the timetable changes. The model above skips that wait.</p>
+<div class="facts">
+<a data-show="proof" href="boot.mp4"><strong>01 / Watch the test ↗</strong><span>54 seconds of continuous footage, from cold boot to the reply. Silent.</span></a>
+<a href="https://github.com/aliiqbal24/short-line/tree/main/proof"><strong>02 / Check the times ↗</strong><span>Inspect the health checks, delivery times and recorded routes.</span></a>
+<a href="https://github.com/aliiqbal24/short-line#give-it-a-minute"><strong>03 / Run your own ↗</strong><span>Open three stations with one Python command. Or build an Admiral image.</span></a>
+</div></section>
+</main>
+<footer>Short Line · Ali Iqbal <a href="https://github.com/aliiqbal24/short-line/blob/main/proof/Short-Line.srt">English captions ↓</a></footer>
+<dialog aria-labelledby="heading"><div><strong id="heading">Short Line</strong><button id="close">Close ×</button></div>
+<video controls playsinline preload="none"></video><a id="file">Open video file ↗</a></dialog>
+</body></html>
