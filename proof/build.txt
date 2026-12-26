@@ -1,0 +1,18 @@
+admrl local-source
+commit: feee2a8
+built: 2026-12-26T17:14:40Z
+go: go1.27.5
+os/arch: linux/amd64
+docker-compose.yml: ok, 1 service(s), 1 image(s)
+Building x86 img, Admiral 1.2.50132504245001, agent v00053.4
+downloading base media (2.6 GiB)
+downloading agent (45.3 MiB)
+verifying inputs  reading [private build directory]
+verifying inputs  image tools: e2fsprogs 1.47.4, btrfs-progs 7.1, mtools 4.0.50, xorriso 1.5.8, util-linux sfdisk 2.42.4, gzip 1.15
+verifying inputs 100%  base media and agent verified
+pulling images  pulling 1 image(s) for linux/amd64
+pulling images 100%  pulled python:3.13-alpine
+assembling  assembling img
+assembling 100%
+writing  writing rail.img
+writing 100%

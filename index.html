@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Short Line · Local post</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script src="art.js" defer></script><script src="app.js" defer></script></head>
+<body>
+<header><div class="mark" aria-hidden="true"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2"><circle cx="22" cy="22" r="20"/><circle cx="22" cy="22" r="15"/><path d="M22 7v30M7 22h30M11 11l22 22M11 33l22-22"/><circle cx="22" cy="22" r="4" fill="currentColor"/></svg></div><strong>Short Line</strong><span class="mono">LOCAL POST</span><button id="about">How it works</button></header>
+<main>
+<section id="scene" aria-label="A miniature railway in the mountains">
+<canvas aria-hidden="true"></canvas>
+<div class="sign"><span id="number" class="mono">STATION 01</span><h1>Juniper</h1></div>
+<div id="sync" class="mono">CONNECTING</div>
+</section>
+<nav id="stops" aria-label="Stations"></nav>
+<section class="desk">
+<div id="welcome" hidden>
+<h2>One more screen makes a railway.</h2>
+<p>On the same Wi-Fi, open <b id="address"></b> and enter line code <b id="code"></b>.</p>
+<div class="buttons"><button id="try" class="primary">Try three stations here →</button><button id="add">Open a station in a tab ↗</button></div>
+</div>
+<form id="letter" hidden>
+<div class="inputs"><label>Deliver to<select id="dest"></select></label><label>Post a note<input id="note" maxlength="64" placeholder="Tea is ready!" required autocomplete="off"></label>
+<button class="primary" type="submit">Dispatch →</button></div>
+</form>
+<div id="board" aria-live="polite" hidden><span class="mono" id="ticket"></span><h2 id="headline"></h2><button class="primary" id="open" hidden>Open letter</button></div>
+<p id="status" role="status"></p>
+</section>
+</main>
+<footer><form id="join"><label>Join a different line <input type="text" placeholder="CODE" id="input" maxlength="5" size="5" autocomplete="off" required></label><button>Join</button></form><span>Keep it light. Messages travel over local HTTP.</span></footer>
+<dialog><h2>All aboard.</h2><p>Each screen is a station. Put them in station order from left to right, or try the three-window railway here.</p><p>The train crosses each stop on its way to the recipient. Only the destination can open the letter. One train runs at a time.</p><p>Use a trusted network and casual notes only. The device keeps a note in memory until it is opened or 45 seconds past arrival. Unattended stops leave the line after 12 seconds without contact.</p><button class="primary" id="close">Got it</button></dialog>
+</body></html>

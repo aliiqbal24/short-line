@@ -1,0 +1,50 @@
+{
+  "description": "Demonstration messages from the narrated film. Seconds relative to the browser recording. Trip fields use the monotonic clock of the VM service in milliseconds.",
+  "events": [
+    {
+      "time": 18.494,
+      "path": "/send",
+      "trip": {
+        "number": 1,
+        "origin": 0,
+        "dest": 2,
+        "route": [
+          0,
+          1,
+          2
+        ],
+        "start": 26756,
+        "arrival": 34556,
+        "step": 3900,
+        "end": 79556
+      }
+    },
+    {
+      "time": 33.776,
+      "path": "/read",
+      "note": "Noodles are ready!"
+    },
+    {
+      "time": 50.811,
+      "path": "/send",
+      "trip": {
+        "number": 2,
+        "origin": 2,
+        "dest": 0,
+        "route": [
+          2,
+          0
+        ],
+        "start": 59073,
+        "arrival": 62973,
+        "step": 3900,
+        "end": 107973
+      }
+    },
+    {
+      "time": 55.942,
+      "path": "/read",
+      "note": "Save me a bowl!"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "contexts": 3,
+  "widths": [
+    390,
+    412,
+    768
+  ],
+  "routing": "0→1→2 then 2→0",
+  "readers": [
+    2,
+    0
+  ],
+  "errors": [],
+  "requests": 181,
+  "allLoopback": true
+}

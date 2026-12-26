@@ -1,0 +1,96 @@
+{
+  "guest": "Admiral x86 standalone",
+  "elapsedSeconds": 53.69,
+  "healthPassed": 74,
+  "firstHealth": 13.016,
+  "lastHealth": 53.341,
+  "frames": [
+    1170,
+    486,
+    1169
+  ],
+  "events": [
+    {
+      "at": 14.749306440353394,
+      "event": "join",
+      "station": 0
+    },
+    {
+      "at": 14.856306552886963,
+      "event": "join",
+      "station": 1
+    },
+    {
+      "at": 14.96130657196045,
+      "event": "join",
+      "station": 2
+    },
+    {
+      "at": 15.409306526184082,
+      "event": "three"
+    },
+    {
+      "at": 18.945306539535522,
+      "event": "send",
+      "station": 0,
+      "trip": {
+        "number": 1,
+        "origin": 0,
+        "dest": 2,
+        "route": [
+          0,
+          1,
+          2
+        ],
+        "start": 11916,
+        "arrival": 19716,
+        "step": 3900,
+        "end": 64716
+      }
+    },
+    {
+      "at": 28.844306468963623,
+      "event": "read",
+      "station": 2,
+      "text": "Noodles are ready!"
+    },
+    {
+      "at": 31.0633065700531,
+      "event": "close",
+      "station": 1
+    },
+    {
+      "at": 43.34330654144287,
+      "event": "two"
+    },
+    {
+      "at": 44.7433066368103,
+      "event": "send",
+      "station": 2,
+      "trip": {
+        "number": 2,
+        "origin": 2,
+        "dest": 0,
+        "route": [
+          2,
+          0
+        ],
+        "start": 37714,
+        "arrival": 41614,
+        "step": 3900,
+        "end": 86614
+      }
+    },
+    {
+      "at": 50.67630648612976,
+      "event": "read",
+      "station": 0,
+      "text": "Save me a bowl!"
+    },
+    {
+      "at": 53.690306663513184,
+      "event": "verified"
+    }
+  ],
+  "browserErrors": []
+}

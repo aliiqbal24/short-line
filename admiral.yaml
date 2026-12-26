@@ -1,0 +1,4 @@
+board: x86
+format: img
+telemetry: off
+compose: docker-compose.yml

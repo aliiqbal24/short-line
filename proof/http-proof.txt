@@ -1,0 +1,6 @@
+GET /health 200 {"ready": true}
+3e5c1db8522bffc2f44b68a391b54391f83f509fe30a52e2843cb61de9a59792 index.html
+25772185926d0c5519121f3231b93de520661b5b90d4322cad7f2e9ce2ba8aac art.js
+c2723fa29574f2ddfde565e2299b04ace9fde94774d6d1c1d9775ed30dc2110b app.js
+44fe528732ecca7a3fbc781b5e6147d828694298e247bd89e291c9c73bfb93cb style.css
+All four served assets match the repository.

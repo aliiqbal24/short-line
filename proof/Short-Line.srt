@@ -1,0 +1,68 @@
+1
+00:00:00,615 --> 00:00:04,028
+I built a railway to tell my family that the noodles are ready.
+
+2
+00:00:05,815 --> 00:00:09,121
+It's called Short Line. Each screen becomes a station.
+
+3
+00:00:10,515 --> 00:00:13,608
+Here are three real browser sessions on one computer.
+
+4
+00:00:14,765 --> 00:00:18,007
+The kitchen is Juniper. Let's send dinner to Snowcap.
+
+5
+00:00:19,965 --> 00:00:21,720
+Keep an eye on the wheels.
+
+6
+00:00:22,615 --> 00:00:26,476
+One clock on the server keeps the train in step across all three screens.
+
+7
+00:00:29,115 --> 00:00:33,146
+Copper Hill sees the train. Only Snowcap gets to open the letter.
+
+8
+00:00:35,165 --> 00:00:38,770
+And there it is. Once it's opened, the server forgets the note.
+
+9
+00:00:40,965 --> 00:00:43,396
+What if somebody takes the middle screen away?
+
+10
+00:00:45,265 --> 00:00:48,976
+After twelve seconds without a signal, the station leaves the line.
+
+11
+00:00:50,715 --> 00:00:53,253
+Now watch the reply take the shortcut home.
+
+12
+00:00:57,465 --> 00:01:03,139
+Two letters delivered. One station gone. And not a single packet had to leave this computer.
+
+13
+00:01:04,465 --> 00:01:08,070
+I packed the whole railway into five files and a Python image.
+
+14
+00:01:09,365 --> 00:01:13,546
+Then I booted Admiral in a virtual machine, with outside traffic blocked.
+
+15
+00:01:14,965 --> 00:01:19,956
+Thirteen seconds from boot to a healthy station. Both of those letters ran through it.
+
+16
+00:01:21,365 --> 00:01:26,271
+Open the same address on another screen. Join the line, and put the tracks side by side.
+
+17
+00:01:28,165 --> 00:01:31,514
+It's definitely slower than a text. That's the best part.
+
